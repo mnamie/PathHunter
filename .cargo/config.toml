@@ -1,0 +1,4 @@
+# Statically link the MSVC C runtime so `ph.exe`/`ph-gui.exe` don't need
+# VCRUNTIME140.dll (the VC++ Redistributable) on the target machine.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
