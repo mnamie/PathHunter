@@ -1,6 +1,10 @@
-# Rust build output
+# Build output (target/ is from the old Rust version)
+build/
 target/
 dist/
+
+# Python
+__pycache__/
 
 # macOS
 .DS_Store

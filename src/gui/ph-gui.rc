@@ -1,0 +1,27 @@
+// The icon and version info that Explorer and Task Manager show.
+#include <winver.h>
+
+// GLFW uses the icon with this name for its windows.
+GLFW_ICON ICON "../../assets/icon.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION PH_VERSION_COMMAS
+PRODUCTVERSION PH_VERSION_COMMAS
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Path Hunter"
+            VALUE "ProductName", "Path Hunter"
+            VALUE "FileVersion", PH_VERSION
+            VALUE "ProductVersion", PH_VERSION
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 0x4B0
+    END
+END
